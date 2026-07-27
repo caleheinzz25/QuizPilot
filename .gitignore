@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Environment and sensitive configs
+.env
+gunadarma-config.json
+screenshots/
+
+# Logs & temp
+*.log
+.DS_Store

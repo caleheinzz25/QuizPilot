@@ -1,0 +1,25 @@
+{
+  "name": "quiz-pilot",
+  "version": "1.0.0",
+  "description": "Browser automation project for automatically/manually solving quizzes with Playwright and decentralized configuration",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test:dry": "node src/index.js --dry-run"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "quiz",
+    "highlight"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "inquirer": "^9.2.15",
+    "openai": "^4.33.0",
+    "playwright": "^1.42.1"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "browser": {
+    "engine": "chromium",
+    "headless": false,
+    "slowMo": 200,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    }
+  },
+  "auth": {
+    "enabled": false,
+    "fields": [
+      { "selector": "#txtNPM", "value": "" },
+      { "selector": "#txtKey", "value": "" }
+    ],
+    "submitSelector": "#btnLogin",
+    "postLoginWaitSelector": "body"
+  },
+  "target": {
+    "url": "https://semesterpendek.gunadarma.ac.id/uman_ujian_pilih_mk.aspx",
+    "waitForSelector": "body"
+  },
+  "selectors": {
+    "questionText": "#main div.w3-main div:nth-child(3), .soal",
+    "answerOptions": "label.radiocontainer, div.radiocontainer, td.jawaban",
+    "radioInput": "input[type=radio]",
+    "submitButton": "#main > div > div > button, #nextbtn, button[type=submit]",
+    "nextButton": "#nextbtn, .w3-btn",
+    "scoreDisplay": "#main"
+  },
+  "highlight": {
+    "enabled": true,
+    "question": {
+      "tags": ["h2", ".question-text", ".soal", "td.soal"],
+      "style": "outline: 3px solid #00FF88 !important; background: rgba(0, 255, 136, 0.15) !important;"
+    },
+    "answer": {
+      "tags": [".answer-option", "label.radiocontainer", "div.radiocontainer", "input[type=radio]", ".jawaban"],
+      "style": "outline: 2px solid #3B82F6 !important; background: rgba(59, 130, 246, 0.15) !important;"
+    },
+    "selected": {
+      "style": "outline: 3px solid #F59E0B !important; background: rgba(245, 158, 11, 0.25) !important;"
+    }
+  },
+  "behavior": {
+    "autoAnswer": false,
+    "delayBetweenActions": 1000,
+    "screenshotOnEachStep": true,
+    "screenshotDir": "screenshots",
+    "manualConfirmBeforeSubmit": true
+  },
+  "manualInput": {
+    "enabled": true,
+    "promptStyle": "cli"
+  },
+  "ai": {
+    "enabled": false,
+    "baseURL": "https://api.deepseek.com",
+    "model": "deepseek-chat",
+    "apiKey": ""
+  }
+}

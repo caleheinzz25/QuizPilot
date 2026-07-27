@@ -1,0 +1,76 @@
+{
+  "browser": {
+    "engine": "chromium",
+    "executablePath": "/usr/bin/brave",
+    "userDataDir": "/home/louiscalvin/.config/BraveSoftware/Brave-Browser",
+    "headless": false,
+    "slowMo": 300,
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36",
+    "headers": {
+      "Accept-Language": "id-ID,id;q=0.9,en-US;q=0.8,en;q=0.7"
+    },
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    }
+  },
+  "auth": {
+    "enabled": true,
+    "fields": [
+      { "selector": "#txtNPM", "value": "YOUR_NPM_HERE" },
+      { "selector": "#txtKey", "value": "YOUR_KEY_HERE" }
+    ],
+    "submitSelector": "#btnLogin",
+    "postLoginWaitSelector": "body"
+  },
+  "preQuizSteps": [],
+  "target": {
+    "url": "https://semesterpendek.gunadarma.ac.id/uman_ujian_pilih_mk.aspx",
+    "waitForSelector": "body"
+  },
+  "selectors": {
+    "questionText": "DIV.card.tampil-soal, .tampil-soal",
+    "answerOptions": "DIV.form-check",
+    "radioInput": "input[name=pilih]",
+    "submitButton": "#lnkNext",
+    "nextButton": "#lnkNext",
+    "scoreDisplay": "body"
+  },
+  "highlight": {
+    "enabled": true,
+    "question": {
+      "tags": [
+        "DIV.card.tampil-soal",
+        ".tampil-soal"
+      ],
+      "style": "outline: 3px solid #00FF88 !important; background: rgba(0, 255, 136, 0.15) !important;"
+    },
+    "answer": {
+      "tags": [
+        "DIV.form-check",
+        "input[name=pilih]"
+      ],
+      "style": "outline: 2px solid #3B82F6 !important; background: rgba(59, 130, 246, 0.15) !important;"
+    },
+    "selected": {
+      "style": "outline: 3px solid #F59E0B !important; background: rgba(245, 158, 11, 0.25) !important;"
+    }
+  },
+  "behavior": {
+    "autoAnswer": false,
+    "delayBetweenActions": 500,
+    "screenshotOnEachStep": true,
+    "screenshotDir": "screenshots",
+    "manualConfirmBeforeSubmit": false
+  },
+  "manualInput": {
+    "enabled": false,
+    "promptStyle": "cli"
+  },
+  "ai": {
+    "enabled": true,
+    "baseURL": "https://api.deepseek.com",
+    "model": "deepseek-chat",
+    "apiKey": ""
+  }
+}
